@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Explora la magia de Turquía: guía turística sobre su gastronomía, cultura y destinos icónicos.">
+    <title>Turquía - Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <div class="logo">
+            <a href="index.html" aria-label="Volver al inicio">
+                <img src="Imagenes/logo.png" alt="Logo oficial de Turismo Turquía"> 
+            </a>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="lugares.html">Lugares</a></li>
+                <li><a href="gastronomia.html">Gastronomía</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Imagenes/inicio.jpg');" aria-label="Bienvenida">
+            <h2 id="mensaje-bienvenida">Cargando saludo...</h2>
+            <h1>Descubre la Magia de Turquía</h1>
+            <p>Un viaje inolvidable entre dos continentes.</p>
+            <button class="btn-explorar" onclick="location.href='lugares.html'">Explorar ahora</button>
+        </section>
+
+        <section class="contenedor-grid inicio-grid" style="grid-template-columns: repeat(2, 1fr); max-width: 800px; margin: 20px auto;">
+            
+<div class="card card-inicio"> <h2>LUGARES</h2>
+    <p>Conoce los destinos más icónicos.</p>
+    <p id="info-lugares" class="info-inicio" style="display: none;">
+        Explora desde Estambul hasta las cuevas de Capadocia.
+    </p>
+    <a href="lugares.html" class="btn-rojo">Ir a Lugares</a>
+</div>
+
+<div class="card card-inicio"> <h2>GASTRONOMÍA</h2>
+    <p>Saborea la cultura turca.</p>
+    <p id="info-gastronomia" class="info-inicio" style="display: none;">
+        Baklava y otros dulces que te encantarán.
+    </p>
+    <a href="gastronomia.html" class="btn-rojo">Ver Recetas</a>
+</div>
+   
+
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 20px; font-family: 'Mont-Thin', sans-serif;">
+        <p>&copy; 2026 Guía Turística de Turquía - Proyecto Académico</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

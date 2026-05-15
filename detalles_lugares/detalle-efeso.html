@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Éfeso - Detalles</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <div class="logo">
+            <a href="../index.html" aria-label="Volver al inicio">
+                 <img src="../Imagenes/logo.png" alt="Logo oficial de Turquía" class="logo-turquia">
+            </a>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../lugares.html">Lugares Turísticos</a></li>
+                <li><a href="../gastronomia.html">Gastronomía</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="detalle-principal">
+        <article>
+            <nav class="navegacion-detalles" aria-label="Navegación entre destinos">
+                <a href="detalle-pamukkale.html" class="btn-retroceder" data-message="Ver el destino anterior: Pamukkale">←Anterior</a>
+                <a href="detalle-antalya.html" class="btn-siguiente" data-message="Ver el siguiente destino: Antalya">siguiente →</a>
+            </nav>
+
+            <h1 class="texto-centrado">Éfeso: Joya del Imperio Romano</h1>
+            
+            <div class="fila-detalle">
+                <section class="columna-izquierda" aria-labelledby="descripcion-efeso">
+                    
+                    <div class="texto-descripcion">
+                        <p>Éfeso fue una de las ciudades más importantes del mundo antiguo y hoy es uno de los sitios arqueológicos mejor conservados del Mediterráneo.</p>
+                        <p>Destacan la impresionante Biblioteca de Celso, el Gran Teatro y el Templo de Artemisa, una de las siete maravillas del mundo antiguo.</p>
+                    </div>
+                </section>
+
+                <aside class="columna-derecha" aria-labelledby="titulo-info-clave">
+                    <div class="cuadro-info">
+                        <h3 id="titulo-info-clave">Información Clave</h3>
+                        <ul>
+                            <li>📍 <strong>Ubicación:</strong> Selçuk, Esmirna</li>
+                            <li>🏛️ <strong>Características:</strong> Ciudad grecorromana masiva</li>
+                            <li>📖 <strong>Destacado:</strong> Biblioteca de Celso</li>
+                            <li>🕒 <strong>Mejor época:</strong> Abril a Junio</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+
+            <section aria-labelledby="titulo-galeria">
+                <h2 id="titulo-galeria" class="texto-centrado margen-galeria">Galería de Fotos</h2>
+                <div class="seccion-galeria-carrusel">
+                    <div class="carrusel-contenedor">
+                        <div class="carrusel-track">
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/efeso-gal-1.jpg" alt="Fachada de la Biblioteca de Celso en Éfeso">
+                            </figure>
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/efeso-gal-2.jpg" alt="Gran Teatro de la ciudad antigua">
+                            </figure>
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/efeso-gal-3.jpg" alt="Columnas del Templo de Adriano">
+                            </figure>
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/efeso-gal-4.jpg" alt="Antiguas casas de terraza con mosaicos">
+                            </figure>
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/efeso-gal-5.jpg" alt="Ruinas de la Vía de los Curetes">
+                            </figure>
+                        </div>
+                    </div>
+                    <p class="instruccion-carrusel">← Desliza para ver más →</p>
+                </div>
+            </section>
+
+            <nav class="contenedor-boton-final" aria-label="Navegación de retorno">
+                <a href="../lugares.html" class="btn-retroceder" data-message="Regresar al listado de lugares turísticos">Volver a lugares turísticos</a>
+            </nav> 
+        </article>
+    </main>
+
+    <footer class="pie-pagina-limpio">
+        <p>&copy; 2026 Explorando Turquía - Proyecto Académico</p>
+    </footer>
+    <script src="../scripts.js"></script>
+</body>
+</html>

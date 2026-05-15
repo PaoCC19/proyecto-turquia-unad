@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Estambul - Detalles</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <div class="logo">
+            <a href="../index.html" aria-label="Volver a la página de inicio">
+               <img src="../Imagenes/logo.png" alt="Logo oficial de Turquía" class="logo-turquia">
+            </a>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../lugares.html">Lugares Turísticos</a></li>
+                <li><a href="../gastronomia.html">Gastronomía</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="detalle-principal">
+        <article>
+            <nav class="navegacion-detalles" aria-label="Navegación de secciones">
+                <a href="../lugares.html" class="btn-retroceder" data-message="Regresar al listado general de lugares">← Lugares Turísticos</a>
+                <a href="detalle-capadocia.html" class="btn-siguiente" data-message="Ver el siguiente destino: Capadocia">Siguiente →</a>
+            </nav>
+            
+            <h1 class="texto-centrado">Estambul: El Puente entre Continentes</h1>
+
+            <div class="fila-detalle">
+                <section class="columna-izquierda" aria-labelledby="descripcion-estambul">
+                    
+                    <div class="texto-descripcion">
+                        <p>Estambul es la única ciudad situada en dos continentes (Europa y Asia). Alberga monumentos icónicos como Santa Sofía, la Mezquita Azul y el bullicioso Gran Bazar.</p>
+                        <p>Su historia abarca los imperios Romano, Bizantino y Otomano, lo que la convierte en un tesoro cultural único en el mundo a orillas del Bósforo.</p>
+                    </div>
+                </section>
+
+                <aside class="columna-derecha" aria-labelledby="titulo-info-clave">
+                    <div class="cuadro-info">
+                        <h3 id="titulo-info-clave">Información Clave</h3>
+                        <ul>
+                            <li>📍 <strong>Ubicación:</strong> Estrecho del Bósforo</li>
+                            <li>🕌 <strong>Características:</strong> Historia Bizantina y Otomana</li>
+                            <li>🚢 <strong>Actividades:</strong> Cruceros y compras</li>
+                            <li>🕒 <strong>Mejor época:</strong> Todo el año</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+
+            <section aria-labelledby="titulo-galeria">
+                <h2 id="titulo-galeria" class="texto-centrado margen-galeria">Galería de Fotos</h2>
+                <div class="seccion-galeria-carrusel">
+                    <div class="carrusel-contenedor">
+                        <div class="carrusel-track">
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/estambul-gal-1.jpg" alt="Vista panorámica de la Mezquita Azul al atardecer">
+                            </figure>
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/estambul-gal-2.jpg" alt="Interior de la majestuosa Santa Sofía">
+                            </figure>
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/estambul-gal-3.jpg" alt="Crucero por el estrecho del Bósforo conectando Europa y Asia">
+                            </figure>
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/estambul-gal-4.jpg" alt="Pasillos coloridos y linternas en el Gran Bazar">
+                            </figure>
+                            <figure class="carrusel-item">
+                                <img src="../Imagenes/estambul-gal-5.jpg" alt="Pescadores en el Puente de Gálata">
+                            </figure>
+                        </div>
+                    </div>
+                    <p class="instruccion-carrusel">← Desliza para ver más →</p>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer class="pie-pagina-limpio">
+        <p>&copy; 2026 Explorando Turquía - Proyecto Académico</p>
+    </footer>
+    <script src="../scripts.js"></script>
+</body>
+</html>
+
